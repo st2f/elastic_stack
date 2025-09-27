@@ -1,0 +1,3 @@
+{"type":"security","timestamp":"2025-09-27T23:16:00","rule":"CSP_VIOLATION","severity":"high","url":"/admin/settings","details":"Inline script detected","count":12,"file":"settings.html"}
+{"type":"security","timestamp":"2025-09-27T23:17:00","rule":"CSRF_POST_OK","severity":"medium","url":"/api/update","method":"POST","expected":"fail","actual":"success","user":"anonymous"}
+{"type":"security","timestamp":"2025-09-27T23:19:00","rule":"XSS_REFLECTED","severity":"high","url":"/search?q=<script>","payload":"<script>alert(1)</script>"}
